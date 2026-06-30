@@ -17,7 +17,7 @@ llm = ChatOpenAI(
 class LLMState(TypedDict):
     question: str
     answer: str
-    accuracy: float
+    accuracy: str
 
 def question(state: LLMState) -> LLMState:
     question = state['question']
